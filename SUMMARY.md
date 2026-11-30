@@ -60,6 +60,11 @@
     * [3.6.4. The Controller and Grounding](3-installation/6-connection/4-controller-ground.md)
     * [3.6.5. Other Cautions](3-installation/6-connection/5-other-caution.md)
     * [3.6.6. Connection of the Ethernet Port for the User](3-installation/6-connection/6-user-eth-port-conn.md)
+  * [3.7. EMC(Electromagnetic Compatibility) countermeasures](3-installation/7-emc-solution/README.md)
+    * [3.7.1. Power System Inspection and Pre-installation](3-installation/7-emc-solution/1-Power-System-Inspection-Pre-installation.md)
+    * [3.7.2. Controller Grounding Inspection](3-installation/7-emc-solution/2-Controller-Grounding-Inspection.md)
+    * [3.7.3. Wiring and Shielding](3-installation/7-emc-solution/3-Wiring-and-Shielding.md)
+    * [3.7.4. Controller Ferrite Core Installation](3-installation/7-emc-solution/4-Controller-Ferrite-Core-Installation.md)
 
 * [4. Basic Configuration of the Controller](4-basic-components/README.md)
   * [4.1. Configuration](4-basic-components/1-config.md)
